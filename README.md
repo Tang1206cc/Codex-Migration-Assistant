@@ -1,8 +1,17 @@
+<p align="center">
+  <img src="assets/brand/ek-logo.jpg" width="168" alt="EK brand logo">
+</p>
+
 <h1 align="center">Codex Device Migration Assistant</h1>
 
 <p align="center">
   把仓库链接交给旧电脑和新电脑上的 Codex，完成本地工作环境的盘点、打包、传输、验证、还原与验收。<br>
   Give this repository link to Codex on both computers to move the local workflow safely.
+</p>
+
+<p align="center">
+  <strong>Designed and developed by EK</strong><br>
+  <sub>An independent community migration toolkit built for OpenAI Codex.</sub>
 </p>
 
 <p align="center">
@@ -18,6 +27,19 @@
   <img src="https://img.shields.io/badge/Package-Schema_v2-8250DF" alt="Package schema v2">
   <img src="https://img.shields.io/badge/Languages-4-16A34A" alt="Four languages">
   <img src="https://img.shields.io/badge/Restore-Transactional-D97706" alt="Transactional restore">
+</p>
+
+<p align="center">
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/Official-Codex-000000?style=flat-square" alt="Official OpenAI Codex website"></a>
+  <a href="https://developers.openai.com/codex/"><img src="https://img.shields.io/badge/Official-Codex_Docs-000000?style=flat-square" alt="Official Codex documentation"></a>
+  <a href="https://openai.com/brand/"><img src="https://img.shields.io/badge/OpenAI-Brand_Guidelines-000000?style=flat-square" alt="OpenAI brand guidelines"></a>
+</p>
+
+<p align="center">
+  <a href="https://openai.com/codex/">
+    <img src="assets/brand/openai-wordmark-official.webp" width="144" alt="OpenAI official wordmark">
+  </a><br>
+  <sub>Codex is an OpenAI product. OpenAI and Codex marks belong to OpenAI. This repository is independent and is not affiliated with, sponsored by, or endorsed by OpenAI.</sub>
 </p>
 
 ---
@@ -888,3 +910,22 @@ macOS、Windows、Linux 間の同一 OS／異なる OS の移行に対応しま�
 本プロジェクトには独自サーバー、アカウントシステム、テレメトリはありません。OpenAI 公式製品ではない独立したコミュニティツールです。
 
 現在オープンソースライセンスは付与されていません。個別の第三者コンポーネントを除き、すべての権利を留保します。
+
+---
+
+<p align="center">
+  <img src="assets/brand/ek-author-card.jpg" width="720" alt="Designed and developed by EK — Author Tang Ziyao 唐梓耀">
+</p>
+
+<p align="center">
+  <strong>EK · Tang Ziyao 唐梓耀</strong><br>
+  <a href="https://github.com/Tang1206cc">GitHub</a>
+  ·
+  <a href="https://openai.com/codex/">OpenAI Codex</a>
+  ·
+  <a href="https://developers.openai.com/codex/">Official Codex documentation</a>
+</p>
+
+<p align="center">
+  <sub>The EK artwork is the project author's brand material. The OpenAI wordmark is displayed unmodified and only to identify the OpenAI service this independent tool supports. See <a href="https://openai.com/brand/">OpenAI Brand Guidelines</a>.</sub>
+</p>

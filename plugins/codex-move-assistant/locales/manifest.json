@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_locale": "zh-CN",
+  "supported_locales": [
+    "en-US",
+    "ja-JP",
+    "zh-Hant"
+  ],
+  "required_files": [
+    "product.json",
+    "pack.md",
+    "restore.md"
+  ],
+  "interaction_contract_version": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "zh-Hant",
+  "product_name": "Codex 換機助手",
+  "short_description": "在不同電腦之間安全遷移 Codex 本機工作環境。",
+  "long_description": "在舊裝置打包記憶、指引、規則、個人 Skills、可攜設定與重建清單，再於新裝置驗證、交易式還原並完成驗收。",
+  "pack": {
+    "display_name": "Codex 換機：收拾行李",
+    "short_description": "盤點並安全打包舊裝置的 Codex 工作環境。",
+    "default_prompt": "使用 $pack-codex-move 盤點這台舊裝置，並在我確認後建立通過驗證的 Codex 行李包。",
+    "confirmation_phrase": "繼續打包"
+  },
+  "restore": {
+    "display_name": "Codex 換機：接收行李",
+    "short_description": "驗證並安全還原 Codex 行李包。",
+    "default_prompt": "使用 $restore-codex-move 先檢查我的 Codex 行李包，在我確認後交易式還原並完成驗收。",
+    "confirmation_phrase": "確認還原"
+  }
+}

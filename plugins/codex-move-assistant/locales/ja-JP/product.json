@@ -1,0 +1,18 @@
+{
+  "locale": "ja-JP",
+  "product_name": "Codex 引っ越しアシスタント",
+  "short_description": "Codex のローカル作業環境を別のパソコンへ安全に移行します。",
+  "long_description": "旧端末でメモリ、ガイダンス、ルール、個人用スキル、移行可能な設定と再構築用インベントリを荷造りし、新端末で検証、トランザクション復元、受け入れ確認を行います。",
+  "pack": {
+    "display_name": "Codex の荷造り",
+    "short_description": "旧端末の Codex 作業環境を調査して安全に梱包します。",
+    "default_prompt": "$pack-codex-move を使って旧端末を調査し、私の確認後に検証済みの Codex 移行パッケージを作成してください。",
+    "confirmation_phrase": "荷造りを続行"
+  },
+  "restore": {
+    "display_name": "Codex の引っ越し受け入れ",
+    "short_description": "移行パッケージを検証し、安全に復元します。",
+    "default_prompt": "$restore-codex-move を使って Codex 移行パッケージを確認し、私の承認後に復元と検証を行ってください。",
+    "confirmation_phrase": "復元を承認"
+  }
+}

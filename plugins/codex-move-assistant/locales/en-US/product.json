@@ -1,0 +1,18 @@
+{
+  "locale": "en-US",
+  "product_name": "Codex Move Assistant",
+  "short_description": "Move your local Codex workflow safely between computers.",
+  "long_description": "Pack memories, guidance, rules, personal skills, portable settings, and reconstruction inventories on the old device; then verify, restore transactionally, and audit the result on the new device.",
+  "pack": {
+    "display_name": "Pack Codex Move",
+    "short_description": "Inventory and pack this device's Codex workflow.",
+    "default_prompt": "Use $pack-codex-move to inventory this old device and, after I confirm, create a verified Codex move package.",
+    "confirmation_phrase": "Continue packing"
+  },
+  "restore": {
+    "display_name": "Restore Codex Move",
+    "short_description": "Verify and restore a Codex move package safely.",
+    "default_prompt": "Use $restore-codex-move to inspect my Codex move package and, after I confirm, restore and validate it.",
+    "confirmation_phrase": "Confirm restore"
+  }
+}

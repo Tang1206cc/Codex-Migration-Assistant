@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 换机：接收行李"
+  short_description: "校验、事务式恢复并验收 Codex 迁移包"
+  default_prompt: "使用 $restore-codex-move 先检查我的 Codex 行李包，在我确认后事务式恢复并完成验收。"

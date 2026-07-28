@@ -1,0 +1,25 @@
+{
+  "name": "codex-move-assistant",
+  "version": "0.3.0",
+  "description": "Safely move a portable Codex workflow across computers with synchronized Simplified Chinese, English, Japanese, and Traditional Chinese experiences.",
+  "author": {
+    "name": "Codex 换机助手项目"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex 换机助手",
+    "shortDescription": "在旧设备打包并在新设备安全恢复 Codex 工作环境。",
+    "longDescription": "提供旧设备收拾行李与新设备接收行李两个 Skill，支持分级盘点、加密、跨平台预检、事务式恢复、冲突保留和恢复验收，并提供简中、英文、日本語与繁中同步交互产品。",
+    "developerName": "Codex 换机助手项目",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "帮我盘点并打包这台旧电脑上的 Codex 工作环境。",
+      "检查这个 Codex 迁移包，并给出安全恢复计划。",
+      "把这份 Codex 行李恢复到新电脑并完成验收。"
+    ]
+  }
+}
